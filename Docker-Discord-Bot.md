@@ -46,7 +46,7 @@ After the container is downloaded, there will be an invite link below the “Red
 
 
 ## References
-https://www.writebots.com/discord-bot-token/#:~:text=A%20Discord%20Bot%20Token%20is,generate%20a%20Discord%20Bot%20Token.
-https://github.com/PhasecoreX/docker-red-discordbot
-https://hub.docker.com/r/jonasbonno/discordbot
+1. https://www.writebots.com/discord-bot-token/#:~:text=A%20Discord%20Bot%20Token%20is,generate%20a%20Discord%20Bot%20Token.
+1. https://github.com/PhasecoreX/docker-red-discordbot
+1. https://hub.docker.com/r/jonasbonno/discordbot
 
